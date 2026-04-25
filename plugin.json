@@ -1,0 +1,13 @@
+{
+  "id": "hue",
+  "name": "Hue",
+  "version": "0.1.0",
+  "description": "Install Hue, generate brand-matched design skills for Claude Code or Codex, and preview their HTML output.",
+  "slots": ["toolbar"],
+  "author": "Ship Studio",
+  "repository": "",
+  "min_app_version": "0.3.53",
+  "icon": "",
+  "required_commands": [],
+  "api_version": 1
+}
